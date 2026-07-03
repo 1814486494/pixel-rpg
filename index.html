@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>像素勇者 · 第一章:深渊之门</title>
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    background: #14121a;
+    height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #000;
+    box-shadow: 0 0 40px rgba(90, 60, 160, .45);
+    border: 2px solid #3a2f55;
+  }
+  #hint {
+    color: #7a7290; font: 12px/1.8 "Microsoft YaHei", sans-serif;
+    margin-top: 8px; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="640" height="480"></canvas>
+  <div id="hint">方向键 / WASD 移动 · Z / Enter / 空格 确认 · X / Esc 取消</div>
+</div>
+<script src="js/sprites.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/battle_ui.js"></script>
+<script src="js/world.js"></script>
+</body>
+</html>
